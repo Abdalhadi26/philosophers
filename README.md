@@ -1,5 +1,7 @@
 *This project has been created as part of the 42 curriculum by aayasrah.*
 
+# philosophers
+
 ## Description
 
 Philosophers is a concurrency project implementing the classic Dining Philosophers problem. One or more philosophers sit at a round table with a bowl of spaghetti and one fork between each pair. A philosopher must pick up both adjacent forks to eat, then puts them down to sleep, then thinks, and repeats. The simulation ends when a philosopher dies of starvation or when all philosophers have eaten a minimum number of times.
